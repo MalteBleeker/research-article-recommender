@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# --- Virtual Environments ---
+.venv/
+venv/
+ENV/
+
+# --- uv (Rust package manager for Python) ---
+uv.lock         #  include for reproducible installs
+.uv/            
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- VS Code ---
+.vscode/
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+
+# --- Build / dist ---
+build/
+dist/
+*.egg-info/
